@@ -1,7 +1,7 @@
 project = "Yuokada's blog"
 copyright = "2025, Yukihiro Okada"
-version = "2.0.0"
-release = "2025.01.02"
+version = "2.0.1"
+release = "2026.12.11"
 
 extensions = ["sphinx.ext.autodoc", "myst_parser"]
 templates_path = ["_templates"]
