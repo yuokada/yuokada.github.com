@@ -27,7 +27,7 @@ jobs:
         with:
           python-version: '3.14'
       - name: Build and check Pages site
-        run: make pages
+        run: make check-pages
       - name: Upload Pages artifact
         if: github.ref == 'refs/heads/master'
         uses: actions/upload-pages-artifact@v5

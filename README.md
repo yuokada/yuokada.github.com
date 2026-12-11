@@ -14,6 +14,8 @@ uv run --locked python -m http.server --bind 127.0.0.1 --directory _build/pages 
 
 Open [localhost:8081](http://127.0.0.1:8081/). The preview uses the same layout as GitHub Pages, including the home page redirect, the `/build/html/` article paths, and legacy article redirects. The build installs dependencies from `uv.lock` and fails on Sphinx warnings. If you use mise, `mise install` installs the configured Python version.
 
+Run `make check-pages` to build and verify the generated artifact using the same checks as CI.
+
 To rebuild when a source page changes:
 
 ```sh
