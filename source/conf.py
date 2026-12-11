@@ -10,7 +10,10 @@ root_doc = "index"
 pygments_style = "sphinx"
 
 html_theme = "haiku"
+html_theme_options = {"body_min_width": "0px"}
 htmlhelp_basename = "myhistorydoc"
+html_static_path = ["_static"]
+html_css_files = ["github-corner.css"]
 
 legacy_redirects = {
     "history": "_history",
