@@ -7,6 +7,7 @@
    history1
    pg_history
    skill
+   github-activity
 
 Indices and tables
 ==================
