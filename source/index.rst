@@ -8,6 +8,7 @@
    pg_history
    skill
    github-activity
+   development-2026-autumn
 
 Indices and tables
 ==================
