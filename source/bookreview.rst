@@ -1,3 +1,5 @@
+:orphan:
+
 ===========
 書評
 ===========
@@ -5,7 +7,6 @@
 .. toctree::
    :maxdepth: 1
 
-   review/little_bets
    review/need_to_google
 
 

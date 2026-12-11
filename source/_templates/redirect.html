@@ -1,0 +1,13 @@
+{%- set destination = pathto(legacy_redirects[pagename]) -%}
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="refresh" content="0; url={{ destination }}">
+  <link rel="canonical" href="{{ destination }}">
+  <title>ページ移転</title>
+</head>
+<body>
+  <a href="{{ destination }}">移転先を開く</a>
+</body>
+</html>
