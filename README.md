@@ -8,16 +8,16 @@ Install [uv](https://docs.astral.sh/uv/getting-started/installation/), clone the
 
 ```sh
 uv python install 3.14
-make html
-uv run --locked python -m http.server --bind 127.0.0.1 --directory _build/html 8000
+make pages
+uv run --locked python -m http.server --bind 127.0.0.1 --directory _build/pages 8081
 ```
 
-Open [localhost:8000](http://127.0.0.1:8000/). The build installs dependencies from `uv.lock`. If you use mise, `mise install` installs the configured Python version.
+Open [localhost:8081](http://127.0.0.1:8081/). The preview uses the same layout as GitHub Pages, including the home page redirect, the `/build/html/` article paths, and legacy article redirects. The build installs dependencies from `uv.lock` and fails on Sphinx warnings. If you use mise, `mise install` installs the configured Python version.
 
 To rebuild when a source page changes:
 
 ```sh
-uv run --locked --extra dev watchmedo shell-command --patterns='*.rst;*.md' --recursive --wait --command='make html' source
+uv run --locked --extra dev watchmedo shell-command --patterns='*.rst;*.md' --recursive --wait --command='make pages' source
 ```
 
 ## Publish to GitHub Pages
@@ -30,15 +30,6 @@ The publishing source is **GitHub Actions** under **Settings → Pages → Build
 
 A push to `master` builds and uploads the artifact. If the run shows **deploy** as **Skipped**, use **Run workflow** from `master` to publish it.
 
-### Preview the published layout
-
-```sh
-make pages
-uv run --locked python -m http.server --bind 127.0.0.1 --directory _build/pages 8081
-```
-
-Open [localhost:8081](http://127.0.0.1:8081/). The home page leads to `/build/html/`, and legacy article URLs redirect to current pages. The build fails on Sphinx warnings.
-
 ### Roll back
 
-Revert the site change on `master` and run **Build and deploy Sphinx** again. To restore the pre-migration snapshot while the `build/html` submodule is still tracked, set the Pages source to **Deploy from a branch → master → / (root)**.
+Revert the site change on `master` and run **Build and deploy Sphinx** again.
