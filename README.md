@@ -22,13 +22,23 @@ uv run --locked --extra dev watchmedo shell-command --patterns='*.rst;*.md' --re
 
 ## Publish to GitHub Pages
 
-`make pages` builds the deployment artifact in `_build/pages/` and fails on Sphinx warnings. Open `_build/pages/index.html` or serve that directory to preview the published layout. The home page links to the site under `/build/html/`. Legacy article URLs redirect to a current page.
+The publishing source is **GitHub Actions** under **Settings → Pages → Build and deployment**.
 
-The **Build and deploy Sphinx** workflow checks pull requests and builds an artifact on `master`. The initial migration uses a manual deployment so the existing branch-based site stays available while the new workflow is reviewed.
+1. Merge the site changes into `master` and check that the **build** job succeeds and uploads the `github-pages` artifact.
+2. Open **Actions → Build and deploy Sphinx**, select **Run workflow**, and choose `master`.
+3. Wait for the **deploy** job to succeed. Open the [published site](https://yuokada.github.io/) and verify that the updated page is available under `/build/html/`.
 
-1. Merge the workflow into `master` and confirm that the Pages artifact builds successfully.
-2. In **Settings → Pages → Build and deployment**, set **Source** to **GitHub Actions**.
-3. In **Actions → Build and deploy Sphinx**, select **Run workflow** from `master`.
-4. Verify the root URL, an article under `/build/html/`, and the old article redirects. Once the new deployment is verified, remove the `build/html` submodule and enable automatic deployment on pushes to `master`.
+A push to `master` builds and uploads the artifact. If the run shows **deploy** as **Skipped**, use **Run workflow** from `master` to publish it.
 
-During the initial rollout, roll back by restoring the Pages source to **Deploy from a branch → master → / (root)**. The submodule on `master` still points to the previous site snapshot.
+### Preview the published layout
+
+```sh
+make pages
+uv run --locked python -m http.server --bind 127.0.0.1 --directory _build/pages 8081
+```
+
+Open [localhost:8081](http://127.0.0.1:8081/). The home page leads to `/build/html/`, and legacy article URLs redirect to current pages. The build fails on Sphinx warnings.
+
+### Roll back
+
+Revert the site change on `master` and run **Build and deploy Sphinx** again. To restore the pre-migration snapshot while the `build/html` submodule is still tracked, set the Pages source to **Deploy from a branch → master → / (root)**.
