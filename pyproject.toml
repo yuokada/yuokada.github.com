@@ -1,15 +1,14 @@
 [project]
 name = "yuokada-github-com"
 version = "0.1.0"
-description = ""
-authors = [{name = "Your Name", email = "you@example.com"}]
+description = "Sphinx sources for Yukihiro Okada's GitHub Pages site"
+authors = [{name = "Yukihiro Okada"}]
 license = {text = "MIT"}
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
     "certifi>=2026.7.22",
     "sphinx>=8.2.3",
-    "sphinx-bootstrap-theme>=0.8.1",
     "myst-parser>=5.1.0",
 ]
 

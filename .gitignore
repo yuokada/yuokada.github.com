@@ -11,8 +11,9 @@ __pycache__/
 # Distribution / packaging
 .Python
 env/
-# build/
-# build/html
+.venv/
+/build/
+/_build/
 develop-eggs/
 dist/
 downloads/

@@ -1,47 +1,52 @@
-name: Build Sphinx Docs
+name: Build and deploy Sphinx
 
 on:
+  pull_request:
+    branches: [master]
   push:
-    branches:
-      - master
-    paths:
-      - '**/*.md'
-      - '**/*.rst'
+    branches: [master]
   workflow_dispatch:
-  # pull_request:
-  #   branches:
-  #     - master
 
 permissions:
-  contents: write
+  contents: read
+
+concurrency:
+  group: pages-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
+      - name: Check out repository
         uses: actions/checkout@v7
         with:
-          fetch-depth: 0
-          submodules: recursive
-      - name: Set up Python
-        uses: actions/setup-python@v7
+          persist-credentials: false
+      - name: Set up uv and Python
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
-          python-version: '3.12'
-      - name: Install dependencies
-        run: |
-          python -m pip install --upgrade pip uv
-          uv export --all-groups --no-hashes |grep -v "urllib\|pyyaml" | pip install --user -r /dev/stdin
-      - name: Build HTML
-        run: make html
-      - name: Commit built docs
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          # git -C build/html remote set-url origin https://x-access-token:${GITHUB_TOKEN}@github.com/${{ github.repository }}.git
-          # git -C build/html fetch origin gh-pages
-          # git -C build/html checkout -B gh-pages origin/gh-pages
-          make push
+          python-version: '3.14'
+      - name: Build and check Pages site
+        run: make pages
+      - name: Upload Pages artifact
+        if: github.ref == 'refs/heads/master'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _build/pages
 
+  deploy:
+    if: github.ref == 'refs/heads/master' && github.event_name == 'workflow_dispatch'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

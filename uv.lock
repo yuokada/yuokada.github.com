@@ -423,15 +423,6 @@ wheels = [
 ]
 
 [[package]]
-name = "sphinx-bootstrap-theme"
-version = "0.8.1"
-source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/4c/32/2c93f58beec8c85113fcbb3f1e213a1a773baaebfa064509a75d1d2f2320/sphinx-bootstrap-theme-0.8.1.tar.gz", hash = "sha256:683e3b735448dadd0149f76edecf95ff4bd9157787e9e77e0d048ca6f1d680df", size = 1209581, upload-time = "2022-02-03T20:27:26.713Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/3a/97/6b76343a692c6cf4481d3a900a0ee589499f8d642e7bcaf0192f9022305f/sphinx_bootstrap_theme-0.8.1-py2.py3-none-any.whl", hash = "sha256:6ef36206c211846ea6cbdb45bc85645578e7c62d0a883361181708f8b6ea743b", size = 1224297, upload-time = "2022-02-03T20:27:24.977Z" },
-]
-
-[[package]]
 name = "sphinxcontrib-applehelp"
 version = "2.0.0"
 source = { registry = "https://pypi.org/simple" }
@@ -540,7 +531,6 @@ dependencies = [
     { name = "certifi" },
     { name = "myst-parser" },
     { name = "sphinx" },
-    { name = "sphinx-bootstrap-theme" },
 ]
 
 [package.optional-dependencies]
@@ -553,7 +543,6 @@ requires-dist = [
     { name = "certifi", specifier = ">=2026.7.22" },
     { name = "myst-parser", specifier = ">=5.1.0" },
     { name = "sphinx", specifier = ">=8.2.3" },
-    { name = "sphinx-bootstrap-theme", specifier = ">=0.8.1" },
     { name = "watchdog", marker = "extra == 'dev'", specifier = ">=6.0.0" },
 ]
 provides-extras = ["dev"]
