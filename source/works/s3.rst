@@ -47,7 +47,11 @@ see: `Amazon EMR と互換性のあるファイルシステム - Amazon EMR <htt
 OSS版のHadoopのオススメ
 -----------------------------
 
-`AmazonS3 - Hadoop Wiki <https://wiki.apache.org/hadoop/AmazonS3>`_
+.. raw:: html
+
+   <del>AmazonS3 - Hadoop Wiki &lt;https&#58;//wiki.apache.org/hadoop/AmazonS3&gt;</del>
+
+..
 
     Recommended: S3A (URI scheme: s3a://) - Hadoop 2.7+
 
@@ -177,12 +181,16 @@ Links
 -----
 
 - `Amazon S3 とは何ですか？ - Amazon Simple Storage Service <http://docs.aws.amazon.com/ja_jp/AmazonS3/latest/dev/Welcome.html>`_
-- `リクエストの実行 - Amazon Simple Storage Service <http://docs.aws.amazon.com/ja_jp/AmazonS3/latest/dev/MakingRequests.html>`_
+- .. raw:: html
+
+     <del>リクエストの実行 - Amazon Simple Storage Service &lt;http&#58;//docs.aws.amazon.com/ja_jp/AmazonS3/latest/dev/MakingRequests.html&gt;</del>
 
 s3cmd
 -----
 
-- `s3cmdのコマンド一覧 | オブジェクトストレージ <https://www.faq.idcf.jp/app/answers/detail/a_id/360/~/s3cmd%E3%81%AE%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E4%B8%80%E8%A6%A7>`_
+- .. raw:: html
+
+     <del>s3cmdのコマンド一覧 | オブジェクトストレージ &lt;https&#58;//www.faq.idcf.jp/app/answers/detail/a_id/360/~/s3cmd%E3%81%AE%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E4%B8%80%E8%A6%A7&gt;</del>
 - `Amazon S3 編。S3 を s3cmd で操作する方法をご説明 | 使い方・ナレコムAWSクラウド | ナレコムAWSレシピ <http://recipe.kc-cloud.jp/archives/1059>`_
 - `s3cmdを使ってS3にアクセスする - スコトプリゴニエフスク通信 <http://perezvon.hatenablog.com/entry/20101216/1292518865>`_
 

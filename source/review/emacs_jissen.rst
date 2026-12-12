@@ -9,7 +9,10 @@ MEMO
 
 ターミナル環境へのインストール
 -------------------------------
-% wget http://ftp.gnu.org/pb/emacs/emacs-23.4.tar.gz
+.. raw:: html
+
+   <del>% wget http&#58;//ftp.gnu.org/pb/emacs/emacs-23.4.tar.gz</del>
+
 % tar xvf emacs-23.4.tar.gz &&  cd  emacs-23.4
 % ./configure --without-x && make && make install
 

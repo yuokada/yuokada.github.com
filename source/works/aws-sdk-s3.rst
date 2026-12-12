@@ -82,24 +82,42 @@ SDKとJava
 - `Overview (AWS SDK for Java - 1.11.72) <http://docs.aws.amazon.com/AWSJavaSDK/latest/javadoc/index.html>`_
 - `Jarファイルメモ(Hishidama's java-archive Memo) <http://www.ne.jp/asahi/hishidama/home/tech/java/jar.html>`_
 - `【AWSの基本を学ぶ】AWS SDKを利用してみよう！【S3 コンストラクタ編】 ｜ Developers.IO <http://dev.classmethod.jp/cloud/aws/aws-sdk-s3-constructor/>`_
-- `テックノート – Amazon AWS SDK(Java)を知るためにサンプルプログラムを読もう <http://javatechnology.net/other/amazon-aws-sdk-sampl/>`_
-- `テックノート – Amazon S3 へファイルをアップロードする方法(Java編) <http://javatechnology.net/other/amazon-s3-fileupload/>`_
+- .. raw:: html
+
+     <del>テックノート – Amazon AWS SDK(Java)を知るためにサンプルプログラムを読もう &lt;http&#58;//javatechnology.net/other/amazon-aws-sdk-sampl/&gt;</del>
+
+- .. raw:: html
+
+     <del>テックノート – Amazon S3 へファイルをアップロードする方法(Java編) &lt;http&#58;//javatechnology.net/other/amazon-s3-fileupload/&gt;</del>
 
 Proxy
 =====
 
 - `rhelmer/caching-s3-proxy: provides an unauthenticated plain HTTP frontend for public and private S3 buckets, and caches on the filesystem using LRU <https://github.com/rhelmer/caching-s3-proxy>`_
-- `azavea/docker-s3-proxy-cache: A proof of concept HTTP caching proxy for requests against Amazon S3. <https://github.com/azavea/docker-s3-proxy-cache>`_
+- .. raw:: html
+
+     <del>azavea/docker-s3-proxy-cache: A proof of concept HTTP caching proxy for requests against Amazon S3. &lt;https&#58;//github.com/azavea/docker-s3-proxy-cache&gt;</del>
+
   これ有力そう。
 - `Nginx S3/Unicorn Proxy with backend keep alive <https://gist.github.com/mikhailov/9639593>`_
-- `Fungoing Labs: Amazon S3のファイルを国内VPS（nginx）にキャッシュして配布 <http://fungoing.blogspot.jp/2010/12/amazon-s3vpsnginx.html>`_
+- .. raw:: html
+
+     <del>Fungoing Labs: Amazon S3のファイルを国内VPS（nginx）にキャッシュして配布 &lt;http&#58;//fungoing.blogspot.jp/2010/12/amazon-s3vpsnginx.html&gt;</del>
+
 - `coopernurse/nginx-s3-proxy: nginx compiled with aws-auth support, suitable for S3 reverse proxy usage <https://github.com/coopernurse/nginx-s3-proxy>`_
 - `anomalizer/ngx_aws_auth: nginx module to proxy to authenticated AWS services <https://github.com/anomalizer/ngx_aws_auth>`_
-- `Monosnap + S3 + proxy cache のスクリーンショット環境 - 9mのパソコン日記 <https://blog.kksg.net/posts/monosnap-s3-proxy-cache>`_
-- `Amazon S3の利用料節約を考えてみる | QK <http://www.s-quad.com/wordpress/?p=1776>`_
+- .. raw:: html
+
+     <del>Monosnap + S3 + proxy cache のスクリーンショット環境 - 9mのパソコン日記 &lt;https&#58;//blog.kksg.net/posts/monosnap-s3-proxy-cache&gt;</del>
+
+- .. raw:: html
+
+     <del>Amazon S3の利用料節約を考えてみる | QK &lt;http&#58;//www.s-quad.com/wordpress/?p=1776&gt;</del>
 
 swagger
 -------
 
-- `How to using NGINX caching proxy with S3 « The Wowza Guru <http://thewowza.guru/how-to-using-nginx-caching-proxy-with-s3/>`_
+- .. raw:: html
+
+     <del>How to using NGINX caching proxy with S3 « The Wowza Guru &lt;http&#58;//thewowza.guru/how-to-using-nginx-caching-proxy-with-s3/&gt;</del>
 - `Amazon S3 プロキシとしてのサンプル API の Swagger 定義 - Amazon API Gateway <http://docs.aws.amazon.com/ja_jp/apigateway/latest/developerguide/api-as-s3-proxy-export-swagger-with-extensions.html>`_
