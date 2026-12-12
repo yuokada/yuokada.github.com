@@ -14,7 +14,7 @@ workflows:
     '.github/workflows/links.yml':
         - 'actions/checkout@v6'
         - 'lycheeverse/lychee-action@v2'
-        - 'peter-evans/create-issue-from-file@v5.0.1'
+        - 'peter-evans/create-issue-from-file@v6.0.0'
 dependencies:
     'actions/checkout@v6':
         ref: 'v6'
@@ -63,8 +63,8 @@ dependencies:
         commit: 'sha1-e7477775783ea5526144ba13e8db5eec57747ce8'
         owner_id: 74027027
         repo_id: 320929718
-    'peter-evans/create-issue-from-file@v5.0.1':
-        ref: 'v5.0.1'
-        commit: 'sha1-e8ef132d6df98ed982188e460ebb3b5d4ef3a9cd'
+    'peter-evans/create-issue-from-file@v6.0.0':
+        ref: 'v6.0.0'
+        commit: 'sha1-fca9117c27cdc29c6c4db3b86c48e4115a786710'
         owner_id: 18365890
         repo_id: 195505864
