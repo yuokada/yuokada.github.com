@@ -5,7 +5,7 @@ description = "Sphinx sources for Yukihiro Okada's GitHub Pages site"
 authors = [{name = "Yukihiro Okada"}]
 license = {text = "MIT"}
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.15,<3.16"
 dependencies = [
     "certifi>=2026.7.22",
     "sphinx>=8.2.3",

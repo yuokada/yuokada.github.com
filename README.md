@@ -7,7 +7,7 @@ This repository contains the Sphinx sources for [Yuokada's blog](https://yuokada
 Install [uv](https://docs.astral.sh/uv/getting-started/installation/), clone the repository, then run these commands from its root:
 
 ```sh
-uv python install 3.14
+uv python install 3.15
 make pages
 uv run --locked python -m http.server --bind 127.0.0.1 --directory _build/pages 8081
 ```

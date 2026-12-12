@@ -64,3 +64,5 @@ target/
 #-------
 .tags
 .tags1
+
+!/.python-version

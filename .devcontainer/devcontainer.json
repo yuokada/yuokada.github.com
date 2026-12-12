@@ -1,5 +1,5 @@
 {
-    "name": "Sphinx (Python 3.14)",
-    "image": "mcr.microsoft.com/devcontainers/python:3.14-trixie",
+    "name": "Sphinx (Python 3.15)",
+    "image": "mcr.microsoft.com/devcontainers/python:3.15-trixie",
     "postCreateCommand": "curl -LsSf https://astral.sh/uv/install.sh | sh && \"$HOME/.local/bin/uv\" sync --locked"
 }

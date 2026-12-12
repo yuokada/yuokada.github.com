@@ -25,7 +25,7 @@ jobs:
       - name: Set up uv and Python
         uses: astral-sh/setup-uv@v10.4.2
         with:
-          python-version: '3.14'
+          python-version: '3.15'
       - name: Build and check Pages site
         run: make check-pages
       - name: Upload Pages artifact
