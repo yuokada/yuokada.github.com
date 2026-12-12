@@ -1,0 +1,18 @@
+# 進捗バーを非表示（CIのログを見やすくする）
+no_progress = true
+
+# 正常とみなすHTTPステータスコード（Bot対策で403を返すサイトを許容する場合）
+accept = ["200..=299", "403"]
+
+# リトライ設定（一時的なネットワークエラー対策）
+max_retries = 2
+retry_wait_time = 5
+
+# 同時接続数を少し抑えてレート制限（429）を回避
+max_concurrency = 4
+
+# チェックから除外するURL（正規表現）
+exclude = [
+  "^mailto:",
+  "^https://(www\\.)?amazon\\.(co\\.jp|com)/", # Amazonは厳しくブロックするため除外するケースが多い
+]

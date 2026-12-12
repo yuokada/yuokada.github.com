@@ -1,0 +1,33 @@
+---
+name: Check Links
+
+on:
+  pull_request:
+    paths:
+      - '**.md'
+      - '.github/lychee.toml'
+  schedule:
+    - cron: '0 0 1 * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  link-checker:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Run lychee
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          # 設定ファイルを読み込み、Markdownファイルを対象にする
+          args: --config .github/lychee.toml './**/*.md'
+          # PR時はリンク切れがあればCIを失敗させ、定期実行時は後のステップでIssueを作るためfalseにする
+          fail: ${{ github.event_name == 'pull_request' }}
+        env:
+          # GitHubリンクのAPIレート制限を回避するためにトークンを渡す
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
