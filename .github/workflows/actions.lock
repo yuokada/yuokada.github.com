@@ -11,7 +11,15 @@ workflows:
         - 'actions/deploy-pages@v5'
         - 'actions/upload-pages-artifact@v5'
         - 'astral-sh/setup-uv@v10.4.2'
+    '.github/workflows/links.yml':
+        - 'actions/checkout@v6'
+        - 'lycheeverse/lychee-action@v2'
 dependencies:
+    'actions/checkout@v6':
+        ref: 'v6'
+        commit: 'sha1-d23441a48e516b6c34aea4fa41551a30e30af803'
+        owner_id: 44036562
+        repo_id: 197814629
     'actions/checkout@v7':
         ref: 'v7'
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
@@ -49,3 +57,8 @@ dependencies:
         commit: 'sha1-25dd0e34f4fe68f24cc83900b1fe3fe149efef98'
         owner_id: 27347476
         repo_id: 371068214
+    'lycheeverse/lychee-action@v2':
+        ref: 'v2'
+        commit: 'sha1-e7477775783ea5526144ba13e8db5eec57747ce8'
+        owner_id: 74027027
+        repo_id: 320929718
