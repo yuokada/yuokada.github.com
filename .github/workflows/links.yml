@@ -24,8 +24,7 @@ jobs:
         id: lychee
         uses: lycheeverse/lychee-action@v2
         with:
-          # 設定ファイルを読み込み、Markdownファイルを対象にする
-          args: --config .github/lychee.toml './**/*.md'
+          args: --config .github/lychee.toml 'source/**/*.md' 'source/**/*.rst'
           # PR時はリンク切れがあればCIを失敗させ、定期実行時は後のステップでIssueを作るためfalseにする
           fail: ${{ github.event_name == 'pull_request' }}
         env:
