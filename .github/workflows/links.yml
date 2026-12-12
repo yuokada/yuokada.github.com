@@ -5,13 +5,17 @@ on:
   pull_request:
     paths:
       - '**.md'
+      - '**.rst'
       - '.github/lychee.toml'
+      - '.github/workflows/links.yml'
   schedule:
-    - cron: '0 0 1 * 1'
+    # 毎週月曜日の午前9時（JST / UTC 0:00）
+    - cron: '0 0 * * 1'
   workflow_dispatch:
 
 permissions:
   contents: read
+  issues: write
 
 jobs:
   link-checker:
@@ -30,3 +34,11 @@ jobs:
         env:
           # GitHubリンクのAPIレート制限を回避するためにトークンを渡す
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Create issue for broken links
+        if: github.event_name != 'pull_request' && steps.lychee.outputs.exit_code != '0'
+        uses: peter-evans/create-issue-from-file@v5.0.1
+        with:
+          title: 'リンク切れ検知レポート (Link Checker Report)'
+          content-filepath: ./lychee/out.md
+          labels: bug
