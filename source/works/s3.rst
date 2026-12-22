@@ -190,8 +190,10 @@ s3cmd
 
 - .. raw:: html
 
-     <del>s3cmdのコマンド一覧 | オブジェクトストレージ &lt;https&#58;//www.faq.idcf.jp/app/answers/detail/a_id/360/~/s3cmd%E3%81%AE%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E4%B8%80%E8%A6%A7&gt;</del>
-- `Amazon S3 編。S3 を s3cmd で操作する方法をご説明 | 使い方・ナレコムAWSクラウド | ナレコムAWSレシピ <http://recipe.kc-cloud.jp/archives/1059>`_
+     <del>s3cmdのコマンド一覧 | オブジェクトストレージ &lt;https&#58;//www.faq.idcf.jp/app/answers/detail/a_id/360/~/s3cmd%E3%81%AE%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E4%B8%80%E8%A6%A7&gt;</del><br />
+- .. raw:: html
+
+     <del>Amazon S3 編。S3 を s3cmd で操作する方法をご説明 | 使い方・ナレコムAWSクラウド | ナレコムAWSレシピ` http&#58;//recipe.kc-cloud.jp/archives/1059</del>
 - `s3cmdを使ってS3にアクセスする - スコトプリゴニエフスク通信 <http://perezvon.hatenablog.com/entry/20101216/1292518865>`_
 
 slides
